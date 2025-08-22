@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio and VS Code settings
+.vscode/
+*.user
+*.suo
+
+# .NET Core-specific
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# NuGet packages
+*.nupkg
+# Uncomment if using package restore
+# packages/
+
+# Temporary files
+*.tmp
+*.temp
+*.db
+
+# OS-specific files
+.DS_Store
+Thumbs.db
